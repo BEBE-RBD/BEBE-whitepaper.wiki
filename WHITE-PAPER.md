@@ -4,7 +4,7 @@ As technology continues to innovate and social interaction methods evolve, the d
 Driven by the continuous advancement of technology, the relationship between humanity and machines has become closer, and the concept of the metaverse has become a reality. With a longing for exploration in the digital age and expectations for future development, BEBE was born.
 
 BEBE is not just an intelligent robot dog but also an exploration of the digital age, an expectation for future development, and a deep understanding of blockchain technology and the concept of community co-construction and sharing.
-
+![](https://ibb.co/x8yWHG6)
 # About BEBE
 As a community-driven platform, BEBE is committed to creating an open metaverse world for global users, enhancing user engagement and entertainment through token rewards. It adopts a revolutionary token economy system, combining the advantages of DeFi and NFT, empowering users with financial mechanisms and gaming experiences, creating a truly unique and lasting ecosystem where users can play for free and easily earn profits.
 
