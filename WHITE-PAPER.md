@@ -44,13 +44,13 @@ BEBE's ecosystem covers multiple aspects, including game features, NFT markets, 
 
 In this ecosystem, everyone has the opportunity to realize their dreams and establish a wonderful journey of shared experiences and sharing with like-minded individuals. Whether creators, investors, artists, or gamers, everyone can find their place in BEBE, leverage their talents and potentials, and achieve a win-win situation between individuals and communities.
 
-**BEBE Digital Wallet: **As an intelligent digital asset management tool closely integrated with BEBE robot dogs, it provides users with secure and convenient digital asset management services. Users can store and manage digital currencies, NFTs, and other virtual assets in this wallet and conduct transactions and transfers at any time.
+**BEBE Digital Wallet: ** As an intelligent digital asset management tool closely integrated with BEBE robot dogs, it provides users with secure and convenient digital asset management services. Users can store and manage digital currencies, NFTs, and other virtual assets in this wallet and conduct transactions and transfers at any time.
 
 **BEBE Smart Contracts:** Built on blockchain technology, BEBE smart contracts provide secure and efficient trading and services for digital assets' circulation.
 
-**BEBE Token: **Serving as the core token of the ecosystem, BEBE token plays a crucial role throughout the entire ecosystem. Users can participate in the governance and development of the ecosystem by holding BEBE tokens and engaging in asset trading within the metaverse world.
+**BEBE Token: ** Serving as the core token of the ecosystem, BEBE token plays a crucial role throughout the entire ecosystem. Users can participate in the governance and development of the ecosystem by holding BEBE tokens and engaging in asset trading within the metaverse world.
 
-**BEBE Community: **A vibrant community composed of individuals passionate about machine dogs, collectively exploring the integration of artificial intelligence and blockchain technology, and driving the project's development and growth.
+**BEBE Community: ** A vibrant community composed of individuals passionate about machine dogs, collectively exploring the integration of artificial intelligence and blockchain technology, and driving the project's development and growth.
 
 ## Token Economics
 BEBE tokens will be obtained through the sharing of ideas and by miners in the metaverse world.
